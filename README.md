@@ -1,5 +1,7 @@
 # Momentum (Atomic Momentum)
 
+**[Download on the App Store](https://apps.apple.com/us/app/atomic-momentum/id6824845677)**
+
 A habit tracker built on the ideas in *Atomic Habits*: **momentum, not perfection**. It rewards showing up instead of punishing a missed day.
 
 Built with Flutter for iPhone first, with Android, macOS and web from the same code.
@@ -22,21 +24,21 @@ Built with Flutter for iPhone first, with Android, macOS and web from the same c
 
 ## Run it
 
-Flutter is bundled in `./flutter` (git-ignored; see below).
+Requires [Flutter](https://docs.flutter.dev/get-started/install) (Dart SDK 3.4 or later). If you keep a local copy of Flutter in `./flutter` (git-ignored), use `./flutter/bin/flutter` wherever the commands below say `flutter`.
 
 ```bash
-./flutter/bin/flutter pub get
+flutter pub get
 
 # iPhone simulator (Xcode 27: start the device from Xcode's DeviceHub first)
-./flutter/bin/flutter run -d "iPhone 17 Pro"
+flutter run -d "iPhone 17 Pro"
 
 # Other targets
-./flutter/bin/flutter run -d macos
-./flutter/bin/flutter run -d chrome --web-port=8080 --web-hostname=localhost
+flutter run -d macos
+flutter run -d chrome --web-port=8080 --web-hostname=localhost
 
 # Tests and analysis
-./flutter/bin/flutter test
-./flutter/bin/flutter analyze
+flutter test
+flutter analyze
 
 # Notifications: six simulated weeks in four time zones, and a real check on a simulator
 tool/notification_sim.sh
@@ -74,6 +76,6 @@ The `swift` branch (checked out at `../atomic-momentum-swift`) holds a SwiftUI f
 See [docs/strategy/product-strategy.md](docs/strategy/product-strategy.md). Next up:
 1. Statistics: the weekly review and rewards (earned freeze and break days)
 2. Onboarding tutorial
-3. App Store and Google Play readiness
+3. Google Play release (the iPhone app is live on the App Store)
 
 Smaller follow-ups are in [docs/future-improvements.md](docs/future-improvements.md).
